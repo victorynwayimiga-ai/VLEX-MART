@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Start setting up your VlexMart store.">
+    <title>Start for Free | VlexMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="start.css">
+</head>
+<body class="start-page">
+    <header class="site-header start-header">
+        <a class="brand" href="index.html" aria-label="VlexMart home">
+            <img src="img/Logo.jpg" alt="VlexMart">
+        </a>
+        <a class="start-back" href="index.html">← Back to store</a>
+        <span class="start-step-label"><span>01</span> YOUR STORE STARTS HERE</span>
+    </header>
+
+    <main class="start-main">
+        <section class="start-intro">
+            <p class="eyebrow">A fresh start for your business</p>
+            <h1>Build a store<br>that feels <span>like yours.</span></h1>
+            <p class="start-description">Take the first step toward your VlexMart storefront. Add a few details to preview the setup journey.</p>
+
+            <div class="start-roadmap" aria-label="Store setup steps">
+                <article>
+                    <span>01</span>
+                    <div><strong>Set your store details</strong><small>Give your idea a name.</small></div>
+                </article>
+                <article>
+                    <span>02</span>
+                    <div><strong>Explore product picks</strong><small>Find items that fit your shop.</small></div>
+                </article>
+                <article>
+                    <span>03</span>
+                    <div><strong>Shape your storefront</strong><small>Make the experience your own.</small></div>
+                </article>
+            </div>
+
+            <div class="start-brand-note">
+                <span aria-hidden="true">✦</span>
+                <p><strong>Shop more. Spend less.</strong><small>Your next idea can start right here.</small></p>
+            </div>
+        </section>
+
+        <section class="start-form-card" aria-labelledby="start-form-title">
+            <div class="start-form-heading">
+                <span class="start-form-mark" aria-hidden="true">V</span>
+                <p class="eyebrow">Your first step</p>
+                <h2 id="start-form-title">Let’s set up<br>your store.</h2>
+                <p>Share a few details to see your signup preview.</p>
+            </div>
+
+            <form class="start-form">
+                <label for="start-name">Your name</label>
+                <input id="start-name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required>
+
+                <label for="start-email">Email address</label>
+                <input id="start-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+
+                <label for="store-name">Store name</label>
+                <input id="store-name" name="storeName" type="text" autocomplete="organization" placeholder="What will you call your store?" required>
+
+                <button class="start-submit" type="submit">Preview my setup <span aria-hidden="true">→</span></button>
+                <p class="start-form-note">Demo signup only. Your details are not sent or saved.</p>
+            </form>
+
+            <div class="start-success" role="status" aria-live="polite" hidden>
+                <span class="start-success-icon" aria-hidden="true">✓</span>
+                <p class="eyebrow">First step complete</p>
+                <h2>Your store idea<br>is taking shape.</h2>
+                <p class="start-success-message"></p>
+                <a href="index.html#products">Explore products <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="start-footer">
+        <img src="img/Logo.jpg" alt="VlexMart">
+        <p>Shop more. Spend less.</p>
+    </footer>
+
+    <script src="start.js"></script>
+    <script src="page-transition.js"></script>
+</body>
+</html>

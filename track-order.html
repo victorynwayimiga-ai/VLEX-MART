@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Check the latest verified delivery updates for your VlexMart order.">
+    <title>Track an Order | VlexMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="track-order.css">
+</head>
+<body class="tracking-page">
+    <header class="site-header tracking-header">
+        <a class="brand" href="index.html" aria-label="VlexMart home">
+            <img src="img/Logo.jpg" alt="VlexMart">
+        </a>
+        <a class="tracking-back" href="index.html">← Back to store</a>
+        <a class="header-cta" href="profile.html">My profile</a>
+    </header>
+
+    <main class="tracking-main">
+        <section class="tracking-intro">
+            <p class="eyebrow">Delivery updates</p>
+            <h1>Track your<br><span>VlexMart order.</span></h1>
+            <p>Enter the order reference and checkout email to see the latest updates recorded by the store.</p>
+        </section>
+
+        <form class="tracking-lookup" id="tracking-lookup">
+            <label>
+                Order reference
+                <input name="reference" autocomplete="off" placeholder="VLX-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" required>
+            </label>
+            <label>
+                Checkout email
+                <input name="email" type="email" autocomplete="email" required>
+            </label>
+            <button type="submit">Find my order <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="tracking-error" role="alert" hidden></p>
+
+        <section class="tracking-result" aria-live="polite" hidden>
+            <div class="tracking-result-heading">
+                <div>
+                    <p class="eyebrow">Order tracking</p>
+                    <h2 class="tracking-reference"></h2>
+                </div>
+                <span class="tracking-current-status"></span>
+            </div>
+            <p class="tracking-disclaimer">These are store-recorded updates, not live GPS. Courier updates appear here after the store adds them.</p>
+            <ol class="tracking-steps" aria-label="Shipment progress"></ol>
+            <section class="tracking-events-section" aria-labelledby="tracking-events-title">
+                <h3 id="tracking-events-title">Shipment activity</h3>
+                <p class="tracking-no-events" hidden>No shipment updates have been posted yet. Your order has not been marked as dispatched.</p>
+                <ol class="tracking-events"></ol>
+            </section>
+        </section>
+    </main>
+
+    <footer class="tracking-footer">
+        <img src="img/Logo.jpg" alt="VlexMart">
+        <p>Shop more. Spend less.</p>
+    </footer>
+
+    <script src="track-order.js"></script>
+</body>
+</html>

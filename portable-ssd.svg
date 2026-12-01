@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="84" y1="53" x2="715" y2="750" gradientUnits="userSpaceOnUse"><stop stop-color="#F0ECE7"/><stop offset="1" stop-color="#D8DEDF"/></linearGradient>
+    <linearGradient id="drive" x1="269" y1="247" x2="528" y2="582" gradientUnits="userSpaceOnUse"><stop stop-color="#4F5B60"/><stop offset="1" stop-color="#20292D"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="38" fill="url(#bg)"/>
+  <circle cx="602" cy="174" r="105" fill="#fff" fill-opacity=".54"/>
+  <path d="M0 611h800v189H0z" fill="#D6CFC6"/>
+  <path d="M0 611h800" stroke="#C1B8AD" stroke-width="4"/>
+  <ellipse cx="400" cy="664" rx="169" ry="25" fill="#2B3437" fill-opacity=".19"/>
+  <g transform="rotate(-9 401 407)">
+    <rect x="273" y="243" width="254" height="333" rx="38" fill="url(#drive)"/>
+    <rect x="291" y="261" width="218" height="297" rx="27" stroke="#7C898D" stroke-opacity=".55" stroke-width="3"/>
+    <path d="M323 313h154" stroke="#AAB4B5" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+    <text x="400" y="414" fill="#F4F4EF" font-family="Arial,sans-serif" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="3">VLEX</text>
+    <text x="400" y="450" fill="#BFCAC9" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="2">PORTABLE SSD</text>
+    <path d="M349 495h102" stroke="#8FA39D" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="400" cy="531" r="7" fill="#72C18D"/>
+    <circle cx="400" cy="243" r="12" fill="#D4DAD8"/>
+    <circle cx="400" cy="243" r="5" fill="#657176"/>
+  </g>
+</svg>

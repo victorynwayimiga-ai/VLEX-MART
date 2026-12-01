@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View your VlexMart demo account dashboard.">
+    <script>
+        if (sessionStorage.getItem("vlexmart-demo-access") !== "true") {
+            window.location.replace("login.html");
+        }
+    </script>
+    <title>My Profile | VlexMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body class="profile-page">
+    <header class="site-header profile-header">
+        <a class="brand" href="index.html" aria-label="VlexMart home">
+            <img src="img/Logo.jpg" alt="VlexMart">
+        </a>
+        <a class="profile-back" href="index.html">← Back to store</a>
+        <a class="profile-header-signout" href="login.html?logout">Sign out</a>
+    </header>
+
+    <main class="profile-main">
+        <section class="profile-welcome">
+            <p class="eyebrow">Your VlexMart account</p>
+            <h1>Your profile.<br><span>Your shopping space.</span></h1>
+            <p>Manage your demo account details and find your way around the store.</p>
+        </section>
+
+        <div class="profile-dashboard">
+            <section class="profile-account-card" aria-labelledby="profile-account-title">
+                <div class="profile-account-heading">
+                    <span class="profile-large-avatar" aria-hidden="true">V</span>
+                    <div>
+                        <p class="eyebrow">Demo account</p>
+                        <h2 id="profile-account-title" class="profile-account-name">VlexMart member</h2>
+                        <p class="profile-account-email"></p>
+                    </div>
+                </div>
+                <div class="profile-account-status">
+                    <span aria-hidden="true">✓</span>
+                    <div><strong>Signed in on this tab</strong><small>Your demo access ends when this tab session ends.</small></div>
+                </div>
+                <p class="profile-demo-note">This is a local demo profile, not a real sign-in account. Its account details stay in this tab and no password is stored. Checkout contact and delivery details are sent to VlexMart’s payment server when you start payment.</p>
+            </section>
+
+            <section class="profile-links" aria-label="Account shortcuts">
+                <a href="index.html#products">
+                    <span class="profile-link-icon" aria-hidden="true">▦</span>
+                    <span><strong>Browse products</strong><small>Explore the full VlexMart collection.</small></span>
+                    <span class="profile-link-arrow" aria-hidden="true">→</span>
+                </a>
+                <a href="offers.html">
+                    <span class="profile-link-icon" aria-hidden="true">✦</span>
+                    <span><strong>Featured deals</strong><small>See this season’s household offers.</small></span>
+                    <span class="profile-link-arrow" aria-hidden="true">→</span>
+                </a>
+                <a href="track-order.html">
+                    <span class="profile-link-icon" aria-hidden="true">↗</span>
+                    <span><strong>Track an order</strong><small>Check the latest store and courier updates.</small></span>
+                    <span class="profile-link-arrow" aria-hidden="true">→</span>
+                </a>
+            </section>
+        </div>
+
+        <section class="profile-recent-orders" aria-labelledby="profile-orders-title">
+            <div class="profile-orders-heading">
+                <div>
+                    <p class="eyebrow">Your activity</p>
+                    <h2 id="profile-orders-title">Recent orders</h2>
+                </div>
+                <a href="index.html#products">Shop products <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="profile-order-empty" hidden>No orders in this browser session yet. Verified Paystack payments and checkout requests will appear here.</p>
+            <p class="profile-order-error" role="alert" hidden>Order history could not be read from this tab.</p>
+            <div class="profile-order-list"></div>
+        </section>
+
+        <section class="profile-wishlist" aria-labelledby="profile-wishlist-title">
+            <div class="profile-orders-heading">
+                <div>
+                    <p class="eyebrow">Saved for later</p>
+                    <h2 id="profile-wishlist-title">Your wishlist</h2>
+                </div>
+                <a href="index.html#products">Browse products <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="profile-wishlist-note">Your saved products stay in this tab’s demo session.</p>
+            <p class="profile-wishlist-empty" hidden>Tap a heart on any product to save it here.</p>
+            <p class="profile-wishlist-error" role="alert" hidden>Wishlist storage is unavailable in this tab.</p>
+            <div class="profile-wishlist-list"></div>
+        </section>
+    </main>
+
+    <footer class="profile-footer">
+        <img src="img/Logo.jpg" alt="VlexMart">
+        <p>Shop more. Spend less.</p>
+    </footer>
+
+    <script src="profile.js"></script>
+    <script src="wishlist.js"></script>
+    <script src="page-transition.js"></script>
+</body>
+</html>

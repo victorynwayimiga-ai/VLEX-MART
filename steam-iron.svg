@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="94" y1="45" x2="709" y2="753" gradientUnits="userSpaceOnUse"><stop stop-color="#F5EDE5"/><stop offset="1" stop-color="#E0D3CB"/></linearGradient>
+    <linearGradient id="iron" x1="245" y1="315" x2="579" y2="572" gradientUnits="userSpaceOnUse"><stop stop-color="#668B8C"/><stop offset="1" stop-color="#315B61"/></linearGradient>
+    <linearGradient id="sole" x1="228" y1="532" x2="570" y2="619" gradientUnits="userSpaceOnUse"><stop stop-color="#F7F4EE"/><stop offset="1" stop-color="#BBC8C5"/></linearGradient>
+    <filter id="shadow" x="130" y="470" width="560" height="221" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="800" height="800" rx="38" fill="url(#bg)"/>
+  <circle cx="621" cy="185" r="108" fill="#fff" fill-opacity=".38"/>
+  <path d="M90 609h620v191H90z" fill="#DDD1C8"/>
+  <path d="M90 609h620" stroke="#C7B8AE" stroke-width="4"/>
+  <ellipse cx="404" cy="620" rx="230" ry="40" fill="#293735" fill-opacity=".19" filter="url(#shadow)"/>
+  <path d="M198 537c47-136 125-206 281-209 58-1 104 17 130 60l41 124c11 33-14 65-48 65H238c-32 0-51-20-40-40Z" fill="url(#iron)"/>
+  <path d="M319 379c19-48 63-76 124-76 55 0 91 29 106 75l-230 1Z" fill="#F2F4F0"/>
+  <path d="M347 377c17-29 46-45 87-45 39 0 65 15 80 45H347Z" fill="#AFC9C4"/>
+  <path d="M220 552c103-15 245-14 407 9-10 16-23 23-45 23H238c-20 0-31-12-18-32Z" fill="url(#sole)"/>
+  <path d="M266 541h43m-22-21 4 15m55 8h43m-21-19 4 14m56 5h43m-20-18 4 14m54 5h39" stroke="#79908E" stroke-width="5" stroke-linecap="round"/>
+  <rect x="344" y="406" width="99" height="49" rx="23" fill="#F5F4F0" fill-opacity=".92"/>
+  <path d="M376 431h36" stroke="#6B9A93" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="483" cy="469" r="12" fill="#E8C06F"/>
+  <path d="M299 270c-17-24-17-46 0-68m61 59c-17-24-17-46 0-68m58 60c-17-24-17-46 0-68" stroke="#fff" stroke-opacity=".72" stroke-width="8" stroke-linecap="round"/>
+</svg>

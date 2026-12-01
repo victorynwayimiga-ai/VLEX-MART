@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Start a dropshipping business with VlexMart.">
+    <script>
+        if (sessionStorage.getItem("vlexmart-demo-access") !== "true") {
+            window.location.replace("login.html");
+        }
+    </script>
+    <title>VlexMart | Shop More, Spend Less</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="VlexMart home">
+            <img src="img/Logo.jpg" alt="VlexMart">
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="#how-it-works">How it works</a>
+            <a href="#products">Products</a>
+            <a href="track-order.html">Track order</a>
+        </nav>
+        <div class="header-actions">
+            <button class="search-toggle" type="button" aria-haspopup="dialog" aria-controls="product-search-dialog" aria-label="Search products">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+                <span>Search</span>
+            </button>
+            <button class="cart-toggle" type="button" aria-controls="cart-drawer" aria-expanded="false" aria-label="Open cart">
+                <span class="cart-label">Cart</span> <span class="cart-count" aria-live="polite">0</span>
+            </button>
+            <div class="profile-menu">
+                <button class="profile-toggle" type="button" aria-haspopup="true" aria-controls="profile-dropdown" aria-expanded="false" aria-label="Open profile menu">
+                    <span class="profile-avatar" aria-hidden="true">V</span>
+                    <span class="profile-label">Profile</span>
+                </button>
+                <div class="profile-dropdown" id="profile-dropdown" hidden>
+                    <div class="profile-dropdown-identity">
+                        <span class="profile-dropdown-avatar" aria-hidden="true">V</span>
+                        <div><strong class="profile-dropdown-name">VlexMart member</strong><small class="profile-dropdown-email"></small></div>
+                    </div>
+                    <a href="profile.html">Profile dashboard <span aria-hidden="true">→</span></a>
+                    <a href="track-order.html">Track an order <span aria-hidden="true">→</span></a>
+                    <a href="login.html?logout">Sign out <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+            <a class="header-cta" href="start.html" aria-label="Start for free"><span>Start for free</span></a>
+        </div>
+    </header>
+
+    <main>
+        <div class="announcement" aria-label="Promotion">
+            <span>New seller offer</span>
+            <p>Launch this month and earn up to <strong>US$8,000</strong> in credits</p>
+            <a href="offers.html">Claim offer <span aria-hidden="true">→</span></a>
+        </div>
+
+        <section class="hero" id="signup">
+            <div class="hero-copy">
+                <p class="eyebrow">Build your online store</p>
+                <h1>Start your<br><span>dropshipping</span><br>business for free</h1>
+                <p class="hero-description">Source products, reach customers, and grow your brand without managing inventory, packaging, or shipping.</p>
+
+                <div class="signup-card">
+                    <div class="signup-heading">
+                        <div>
+                            <p class="signup-kicker">Start for free</p>
+                            <h2>Stay for <span>US$1</span><small>/month</small></h2>
+                        </div>
+                        <span class="offer-badge">3 months</span>
+                    </div>
+                    <p class="signup-copy">Earn up to US$8,000 in eligible credits.</p>
+                    <form class="signup-form">
+                        <label class="sr-only" for="email">Email address</label>
+                        <input id="email" type="email" name="email" placeholder="Enter your email address" required>
+                        <button type="submit" aria-label="Continue with email">
+                            <span aria-hidden="true">&rarr;</span>
+                        </button>
+                    </form>
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                    <p class="signup-footnote"><span aria-hidden="true">✦</span> A lighter way to launch your store</p>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="scene-heading">
+                    <span class="scene-spark" aria-hidden="true">✦</span>
+                    <div>
+                        <span>VLEXMART MARKETPLACE</span>
+                        <strong>Fresh finds for your store</strong>
+                    </div>
+                </div>
+                <article class="hero-feature-product">
+                    <div class="hero-product-image">
+                        <img src="img/Sleek Black Wireless Headphones.png" alt="Black wireless headphones">
+                        <span class="product-tag">BESTSELLER</span>
+                    </div>
+                    <div class="hero-product-caption">
+                        <div>
+                            <span>TECH • READY TO SHIP</span>
+                            <strong>Wireless headphones</strong>
+                        </div>
+                        <b>₦300,000</b>
+                    </div>
+                </article>
+                <article class="hero-mini-product">
+                    <div class="mini-product-image">
+                        <img src="img/OLEVS Black Dial Stainless Steel Watch.png" alt="Black stainless steel watch">
+                    </div>
+                    <div class="mini-product-caption">
+                        <span>NEW ARRIVAL</span>
+                        <strong>Everyday style</strong>
+                    </div>
+                </article>
+                <div class="shipping-chip">
+                    <span class="shipping-icon" aria-hidden="true">↗</span>
+                    <span><strong>Order to doorstep</strong><small>Fulfillment made simple</small></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="proof-bar" aria-label="VlexMart highlights">
+            <div class="proof-item">
+                <strong>10K+</strong>
+                <span>Curated products</span>
+            </div>
+            <div class="proof-item">
+                <strong>50+</strong>
+                <span>Countries reached</span>
+            </div>
+            <div class="proof-item">
+                <strong>24/7</strong>
+                <span>Seller support</span>
+            </div>
+        </section>
+
+        <section class="brand-network" aria-label="VlexMart brand network">
+            <div class="network-heading">
+                <p class="eyebrow">The VlexMart network</p>
+                <h2>One store.<br><span>Endless possibilities.</span></h2>
+            </div>
+            <div class="network-orbit" aria-hidden="true">
+                <span class="orbit-ring ring-one"></span>
+                <span class="orbit-ring ring-two"></span>
+                <span class="orbit-core">
+                    <strong>50+</strong>
+                    <small>markets</small>
+                </span>
+                <span class="orbit-node node-one">Fashion</span>
+                <span class="orbit-node node-two">Tech</span>
+                <span class="orbit-node node-three">Home</span>
+                <span class="orbit-node node-four">Wellness</span>
+            </div>
+        </section>
+
+        <section class="how-it-works" id="how-it-works">
+            <div class="section-heading">
+                <p class="eyebrow">Simple setup</p>
+                <h2>From signup to first sale</h2>
+            </div>
+            <div class="steps">
+                <article class="step">
+                    <span class="step-number">01</span>
+                    <div class="step-icon" aria-hidden="true">＋</div>
+                    <h3>Create your account</h3>
+                    <p>Set up your VlexMart seller profile in minutes.</p>
+                </article>
+                <article class="step">
+                    <span class="step-number">02</span>
+                    <div class="step-icon" aria-hidden="true">▣</div>
+                    <h3>Add winning products</h3>
+                    <p>Choose from trusted products for your online store.</p>
+                </article>
+                <article class="step">
+                    <span class="step-number">03</span>
+                    <div class="step-icon" aria-hidden="true">↗</div>
+                    <h3>Launch and sell</h3>
+                    <p>Reach customers while fulfillment is handled for you.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="section-heading">
+                <p class="eyebrow">Everything you need</p>
+                <h2>Built for faster growth</h2>
+            </div>
+            <div class="feature-grid">
+                <button class="feature-btn" type="button" data-feature="sourcing" aria-haspopup="dialog" aria-controls="sourcing-dialog"><span>01</span> Product sourcing</button>
+                <button class="feature-btn" type="button" data-feature="shipping" aria-haspopup="dialog" aria-controls="sourcing-dialog"><span>02</span> Automated shipping</button>
+                <button class="feature-btn" type="button" data-feature="payments" aria-haspopup="dialog" aria-controls="sourcing-dialog"><span>03</span> Secure payments</button>
+                <button class="feature-btn" type="button" data-feature="analytics" aria-haspopup="dialog" aria-controls="sourcing-dialog"><span>04</span> Sales analytics</button>
+                <button class="feature-btn" type="button" data-feature="branding" aria-haspopup="dialog" aria-controls="sourcing-dialog"><span>05</span> Branding tools</button>
+                <button class="feature-btn" type="button" data-feature="support" aria-haspopup="dialog" aria-controls="sourcing-dialog"><span>06</span> Priority support</button>
+            </div>
+        </section>
+
+        <section class="products" id="products">
+            <div class="section-heading products-heading">
+                <div>
+                    <p class="eyebrow">Popular picks</p>
+                    <h2>Trending products</h2>
+                </div>
+                <button class="view-cart" type="button" aria-controls="cart-drawer" aria-expanded="false">
+                    <svg class="view-cart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 1.9-1.4L21 8H6"></path>
+                        <circle cx="10" cy="19" r="1"></circle>
+                        <circle cx="18" cy="19" r="1"></circle>
+                    </svg>
+                    <span class="view-cart-label">View cart</span>
+                    <span class="view-cart-arrow" aria-hidden="true">→</span>
+                </button>
+            </div>
+            <div class="catalog-search-status" role="status" aria-live="polite" hidden>
+                <span class="catalog-search-message"></span>
+                <button class="catalog-search-clear" type="button">Show all products</button>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-image"><img src="img/Sleek Black Wireless Headphones.png" alt="Sleek black wireless headphones"></div>
+                    <div class="product-info">
+                        <div><h3>Wireless Headphones</h3><p>Premium audio</p></div>
+                        <strong>$200</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Wireless Headphones">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Wireless Headphones">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/OLEVS Black Dial Stainless Steel Watch.png" alt="Olevs black dial stainless steel watch"></div>
+                    <div class="product-info">
+                        <div><h3>Stainless Steel Watch</h3><p>Classic collection</p></div>
+                        <strong>$240</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Stainless Steel Watch">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Stainless Steel Watch">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/White, Black and Red Trainer Pair.png" alt="White, black and red trainer sneakers"></div>
+                    <div class="product-info">
+                        <div><h3>Street Trainers</h3><p>Performance range</p></div>
+                        <strong>$150</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Street Trainers">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Street Trainers">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card" data-search-keywords="bag backpack rucksack">
+                    <div class="product-image"><img src="img/Sleek Black Nike Laptop Backpack.png" alt="Sleek black Nike laptop backpack"></div>
+                    <div class="product-info">
+                        <div><h3>Tech Backpack</h3><p>Everyday essential</p></div>
+                        <strong>$350</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Tech Backpack">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Tech Backpack">Chat now</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="product-grid product-grid-secondary">
+                <article class="product-card">
+                    <div class="product-image"><img src="img/Sleek Black 20,000mAh Power Bank.png" alt="Sleek black 20,000mAh power bank"></div>
+                    <div class="product-info">
+                        <div><h3>Power Bank</h3><p>20,000mAh capacity</p></div>
+                        <strong>$200</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Power Bank">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Power Bank">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/Rechargeable Triple-Fan Gadget Display.png" alt="Rechargeable triple-fan gadget"></div>
+                    <div class="product-info">
+                        <div><h3>Triple-Fan Gadget</h3><p>Rechargeable cooling</p></div>
+                        <strong>$180</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Triple-Fan Gadget">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Triple-Fan Gadget">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/HP Laptop with Windows 11 Start Menu.png" alt="HP laptop with Windows 11"></div>
+                    <div class="product-info">
+                        <div><h3>Windows Laptop</h3><p>Ready to work</p></div>
+                        <strong>$1,500</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Windows Laptop">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Windows Laptop">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/Vivid 4K Smart TV Home Screen.png" alt="Vivid 4K smart television"></div>
+                    <div class="product-info">
+                        <div><h3>4K Smart TV</h3><p>Home entertainment</p></div>
+                        <strong>$3,500</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="4K Smart TV">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="4K Smart TV">Chat now</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-heading products-heading more-products-heading">
+                <div>
+                    <p class="eyebrow">Fresh finds</p>
+                    <h2>More to explore</h2>
+                </div>
+            </div>
+            <div class="product-grid product-grid-secondary">
+                <article class="product-card">
+                    <div class="product-image"><img src="img/Samsung Galaxy S25 Ultra Showcase.png" alt="Modern smartphone with a vivid display"></div>
+                    <div class="product-info">
+                        <div><h3>Everyday Smartphone</h3><p>Bright, edge-to-edge display</p></div>
+                        <strong>$620</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Everyday Smartphone">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Everyday Smartphone">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/Fully Stocked Samsung Fridge Advertisement.png" alt="Modern stainless steel refrigerator"></div>
+                    <div class="product-info">
+                        <div><h3>Modern Refrigerator</h3><p>Spacious home cooling</p></div>
+                        <strong>$1,250</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Modern Refrigerator">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Modern Refrigerator">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/Philips Blue Steam Iron in Action.png" alt="Teal steam iron with a ceramic soleplate"></div>
+                    <div class="product-info">
+                        <div><h3>Steam Iron</h3><p>Smooth everyday ironing</p></div>
+                        <strong>$85</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Steam Iron">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Steam Iron">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/coffe table.avif" alt="Contemporary wooden coffee table styled for a living room"></div>
+                    <div class="product-info">
+                        <div><h3>Modern Coffee Table</h3><p>Warm wood, clean lines</p></div>
+                        <strong>$390</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Modern Coffee Table">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Modern Coffee Table">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/digital-air fryer.avif" alt="Compact digital air fryer with a pull-out basket"></div>
+                    <div class="product-info">
+                        <div><h3>Digital Air Fryer</h3><p>Easy weeknight cooking</p></div>
+                        <strong>$160</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Digital Air Fryer">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Digital Air Fryer">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/glass-jug.jpg" alt="Glass jug blender with fresh fruit inside"></div>
+                    <div class="product-info">
+                        <div><h3>Glass Jug Blender</h3><p>Fresh blends at home</p></div>
+                        <strong>$120</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Glass Jug Blender">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Glass Jug Blender">Chat now</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-heading products-heading more-products-heading">
+                <div>
+                    <p class="eyebrow">Connected living</p>
+                    <h2>Digital essentials</h2>
+                </div>
+            </div>
+            <div class="product-grid product-grid-secondary">
+                <article class="product-card">
+                    <div class="product-image"><img src="img/dual wifi.avif" alt="Dual-band Wi-Fi router with antennas"></div>
+                    <div class="product-info">
+                        <div><h3>Dual-Band Wi-Fi Router</h3><p>Reliable home connectivity</p></div>
+                        <strong>$95</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Dual-Band Wi-Fi Router">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Dual-Band Wi-Fi Router">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/wifi-extender.jpg" alt="Compact mesh Wi-Fi extender"></div>
+                    <div class="product-info">
+                        <div><h3>Mesh Wi-Fi Extender</h3><p>Bring signal to more rooms</p></div>
+                        <strong>$65</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Mesh Wi-Fi Extender">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Mesh Wi-Fi Extender">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/ear-pod.jpg" alt="Wireless earbuds with a charging case"></div>
+                    <div class="product-info">
+                        <div><h3>Wireless Earbuds</h3><p>Everyday audio on the go</p></div>
+                        <strong>$75</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Wireless Earbuds">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Wireless Earbuds">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/smart speaker.webp" alt="Compact smart speaker"></div>
+                    <div class="product-info">
+                        <div><h3>Smart Speaker</h3><p>Room-filling wireless sound</p></div>
+                        <strong>$110</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Smart Speaker">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Smart Speaker">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/indoor camera.avif" alt="Indoor security camera with wall mount"></div>
+                    <div class="product-info">
+                        <div><h3>Indoor Security Camera</h3><p>Keep an eye on your space</p></div>
+                        <strong>$85</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Indoor Security Camera">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Indoor Security Camera">Chat now</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image"><img src="img/portable ssd.jpg" alt="Portable solid-state drive"></div>
+                    <div class="product-info">
+                        <div><h3>Portable SSD</h3><p>Compact file storage</p></div>
+                        <strong>$130</strong>
+                    </div>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Portable SSD">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Portable SSD">Chat now</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="img/Logo.jpg" alt="VlexMart">
+        <p>Shop more. Spend less.</p>
+        <a class="account-signout" href="login.html?logout">Sign out</a>
+    </footer>
+
+    <dialog class="sourcing-dialog" id="sourcing-dialog" aria-labelledby="sourcing-title">
+        <div class="sourcing-panel">
+            <section class="sourcing-visual" id="feature-visual" aria-label="Product sourcing preview">
+                <div class="sourcing-visual-label">
+                    <span class="sourcing-spark" aria-hidden="true">✦</span>
+                    <span><span id="feature-visual-title">THE SOURCING DESK</span><small id="feature-visual-subtitle">Curate your next collection</small></span>
+                </div>
+                <div class="sourcing-product-card sourcing-product-primary">
+                    <img id="feature-preview-image" src="img/Sleek Black Wireless Headphones.png" alt="Wireless headphones">
+                    <div><span id="feature-preview-label">TECH PICK</span><strong id="feature-preview-caption">Everyday essentials</strong></div>
+                </div>
+                <div class="sourcing-product-card sourcing-product-secondary">
+                    <img id="feature-secondary-image" src="img/coffe table.avif" alt="Modern wooden coffee table">
+                    <div><span id="feature-secondary-label">HOME PICK</span><strong id="feature-secondary-caption">Made for living</strong></div>
+                </div>
+                <span class="sourcing-orbit-label sourcing-orbit-one" id="feature-orbit-one">Curated</span>
+                <span class="sourcing-orbit-label sourcing-orbit-two" id="feature-orbit-two">Ready to explore</span>
+                <div class="sourcing-visual-footer"><span></span><span id="feature-visual-footer">PICKS FOR YOUR STORE</span></div>
+            </section>
+
+            <section class="sourcing-content">
+                <button class="sourcing-close" type="button" aria-label="Close product sourcing">×</button>
+                <p class="eyebrow" id="feature-eyebrow">01 / Product sourcing</p>
+                <h2 id="sourcing-title"><span class="feature-title-lead">Find your next</span><br><span class="feature-title-highlight">best seller.</span></h2>
+                <p class="sourcing-description" id="feature-description">Explore a thoughtfully arranged range of products, compare prices, and choose what fits your store.</p>
+                <ol class="sourcing-steps">
+                    <li><span>01</span><div><strong data-feature-step-title>Browse by category</strong><small data-feature-step-copy>Explore tech, home, fashion, and more.</small></div></li>
+                    <li><span>02</span><div><strong data-feature-step-title>Review each product</strong><small data-feature-step-copy>Check the listing and price before you choose.</small></div></li>
+                    <li><span>03</span><div><strong data-feature-step-title>Build your collection</strong><small data-feature-step-copy>Add the products you want to feature.</small></div></li>
+                </ol>
+                <button class="sourcing-browse" type="button"><span class="sourcing-action-label">Explore products</span><span aria-hidden="true">→</span></button>
+                <p class="sourcing-note" id="feature-note">Supplier integrations are not connected in this preview.</p>
+            </section>
+        </div>
+    </dialog>
+
+    <dialog class="product-search-dialog" id="product-search-dialog" aria-labelledby="product-search-title">
+        <div class="product-search-panel">
+            <div class="product-search-topline">
+                <span><i aria-hidden="true">✦</i> VLEXMART / FIND</span>
+                <button class="product-search-close" type="button" aria-label="Close product search">×</button>
+            </div>
+            <p class="eyebrow">The good-find desk</p>
+            <h2 id="product-search-title">What are you <span>looking for?</span></h2>
+            <p class="product-search-intro">Search the collection by product name or a detail that matters to you.</p>
+            <form class="product-search-form">
+                <label for="product-search-input">Product or keyword</label>
+                <div class="product-search-field">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+                    <input id="product-search-input" type="search" name="query" placeholder="Try “Wi-Fi router” or “headphones”" autocomplete="off" required>
+                    <button type="submit">Find it <span aria-hidden="true">→</span></button>
+                </div>
+            </form>
+            <div class="product-search-suggestions" aria-label="Popular searches">
+                <span>Quick finds</span>
+                <button type="button" data-search-term="Wi-Fi">Wi-Fi</button>
+                <button type="button" data-search-term="home">Home</button>
+                <button type="button" data-search-term="audio">Audio</button>
+            </div>
+            <p class="product-search-footnote">Search across product names, descriptions, and image details.</p>
+        </div>
+    </dialog>
+
+    <div class="cart-overlay" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping cart">
+        <div class="cart-header">
+            <div>
+                <p class="eyebrow">Your selection</p>
+                <h2>Shopping cart</h2>
+            </div>
+            <button class="cart-close" type="button" aria-label="Close cart">×</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong>₦0</strong>
+            </div>
+            <button class="checkout-button" type="button" disabled>Continue to checkout</button>
+        </div>
+    </aside>
+
+    <script type="module" src="script.js"></script>
+    <script src="profile-menu.js"></script>
+    <script src="product-gallery.js"></script>
+    <script src="wishlist.js"></script>
+    <script src="page-transition.js"></script>
+</body>
+</html>

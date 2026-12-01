@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="46" x2="711" y2="752" gradientUnits="userSpaceOnUse"><stop stop-color="#F1EAE2"/><stop offset="1" stop-color="#D9DEE0"/></linearGradient>
+    <linearGradient id="case" x1="271" y1="432" x2="540" y2="598" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFDF8"/><stop offset="1" stop-color="#CAD1D0"/></linearGradient>
+    <linearGradient id="bud" x1="296" y1="198" x2="380" y2="406" gradientUnits="userSpaceOnUse"><stop stop-color="#FAFAF6"/><stop offset="1" stop-color="#BFCAC8"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="38" fill="url(#bg)"/>
+  <circle cx="608" cy="176" r="102" fill="#fff" fill-opacity=".56"/>
+  <path d="M0 613h800v187H0z" fill="#D6CFC6"/>
+  <path d="M0 613h800" stroke="#BFB6AB" stroke-width="4"/>
+  <ellipse cx="405" cy="649" rx="186" ry="26" fill="#303638" fill-opacity=".18"/>
+  <path d="M295 282c0-42 34-76 76-76s76 34 76 76v40c0 25-20 45-45 45h-62c-25 0-45-20-45-45v-40Z" fill="url(#bud)" stroke="#AAB5B3" stroke-width="5"/>
+  <rect x="349" y="334" width="46" height="85" rx="23" fill="url(#bud)" stroke="#AAB5B3" stroke-width="5"/>
+  <circle cx="370" cy="282" r="30" fill="#E8ECE8"/>
+  <path d="M463 245c0-38 31-69 69-69s69 31 69 69v35c0 24-19 43-43 43h-52c-24 0-43-19-43-43v-35Z" fill="url(#bud)" stroke="#AAB5B3" stroke-width="5"/>
+  <rect x="511" y="299" width="43" height="83" rx="21" fill="url(#bud)" stroke="#AAB5B3" stroke-width="5"/>
+  <circle cx="532" cy="245" r="27" fill="#E8ECE8"/>
+  <rect x="255" y="439" width="290" height="160" rx="67" fill="url(#case)" stroke="#AAB5B3" stroke-width="5"/>
+  <path d="M259 486h282" stroke="#AAB5B3" stroke-width="5"/>
+  <circle cx="400" cy="546" r="8" fill="#70A985"/>
+  <path d="M340 478c21-18 43-27 66-27m-8 27c13-10 26-15 39-15" stroke="#fff" stroke-opacity=".9" stroke-width="7" stroke-linecap="round"/>
+</svg>

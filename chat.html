@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ask the VlexMart shopping assistant about a product.">
+    <title>Product Chat | VlexMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chat.css">
+</head>
+<body class="chat-page">
+    <header class="site-header chat-header">
+        <a class="brand" href="index.html" aria-label="VlexMart home">
+            <img src="img/Logo.jpg" alt="VlexMart">
+        </a>
+        <a class="chat-back" href="index.html#products">← Back to products</a>
+        <span class="chat-header-label"><span aria-hidden="true"></span> PRODUCT ASSISTANT</span>
+    </header>
+
+    <main class="chat-main">
+        <section class="chat-intro">
+            <p class="eyebrow">A little help goes a long way</p>
+            <h1>Let’s talk <span>products.</span></h1>
+            <p>Ask a question and get a quick answer from the VlexMart shopping assistant.</p>
+        </section>
+
+        <section class="chat-layout" aria-label="Product chat">
+            <aside class="chat-product-card" aria-label="Product you are asking about">
+                <div class="chat-product-image-wrap">
+                    <img class="chat-product-image" src="img/Logo.jpg" alt="">
+                    <span class="chat-product-tag">YOUR PRODUCT</span>
+                </div>
+                <div class="chat-product-copy">
+                    <p class="eyebrow">In focus</p>
+                    <h2 class="chat-product-name">VlexMart product</h2>
+                    <p class="chat-product-details"></p>
+                    <strong class="chat-product-price"></strong>
+                </div>
+                <a class="chat-browse-link" href="index.html#products">Browse more products <span aria-hidden="true">→</span></a>
+            </aside>
+
+            <section class="chat-panel" aria-labelledby="chat-title">
+                <header class="chat-panel-header">
+                    <span class="chat-avatar" aria-hidden="true">V</span>
+                    <div>
+                        <h2 id="chat-title">VlexMart assistant</h2>
+                        <p><span aria-hidden="true"></span> Shopping help · instant replies</p>
+                    </div>
+                    <span class="chat-demo-label">PREVIEW</span>
+                </header>
+
+                <div class="chat-messages" role="log" aria-live="polite" aria-relevant="additions text">
+                    <article class="chat-message chat-message-assistant">
+                        <span class="chat-message-avatar" aria-hidden="true">V</span>
+                        <div>
+                            <p class="chat-message-author">VlexMart assistant</p>
+                            <p class="chat-bubble chat-welcome">Hi! I can help you with this product. What would you like to know?</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="chat-quick-prompts" aria-label="Suggested questions">
+                    <button type="button" data-prompt="How much does it cost?">Price?</button>
+                    <button type="button" data-prompt="Tell me more about this product.">Product details</button>
+                    <button type="button" data-prompt="What are the delivery options?">Delivery</button>
+                </div>
+
+                <form class="chat-compose">
+                    <label class="sr-only" for="chat-message">Your message</label>
+                    <input id="chat-message" name="message" type="text" maxlength="400" placeholder="Ask about this product..." autocomplete="off" required>
+                    <button type="submit" aria-label="Send message">
+                        <span>Send</span>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"></path></svg>
+                    </button>
+                </form>
+                <p class="chat-disclaimer">Assistant preview: replies are generated on this page. No live agent or external AI service is connected.</p>
+            </section>
+        </section>
+    </main>
+
+    <footer class="chat-footer">
+        <img src="img/Logo.jpg" alt="VlexMart">
+        <p>Shop more. Spend less.</p>
+    </footer>
+
+    <script src="chat.js"></script>
+    <script src="page-transition.js"></script>
+</body>
+</html>

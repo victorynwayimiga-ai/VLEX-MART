@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confirm your VlexMart payment securely.">
+    <title>Payment status | VlexMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body class="checkout-page">
+    <header class="site-header checkout-header">
+        <a class="brand" href="index.html" aria-label="VlexMart home">
+            <img src="img/Logo.jpg" alt="VlexMart">
+        </a>
+        <span class="secure-label"><span aria-hidden="true">✓</span> Payment verification</span>
+    </header>
+
+    <main class="checkout-main">
+        <section class="order-confirmation" aria-live="polite" aria-labelledby="payment-title">
+            <div class="confirmation-mark" id="payment-mark" aria-hidden="true">…</div>
+            <p class="eyebrow" id="payment-eyebrow">Verifying payment</p>
+            <h1 id="payment-title">Checking with Paystack.</h1>
+            <p class="confirmation-copy" id="payment-copy">Please keep this page open while we confirm your transaction.</p>
+            <p class="confirmation-number" id="payment-reference"></p>
+            <a class="header-cta" href="profile.html">Go to your profile</a>
+            <a class="checkout-back payment-track-link" href="track-order.html">Track this order</a>
+            <a class="checkout-back payment-home-link" href="index.html">Back to VlexMart</a>
+        </section>
+    </main>
+
+    <footer>
+        <img src="img/Logo.jpg" alt="VlexMart">
+        <p>Shop more. Spend less.</p>
+    </footer>
+    <script type="module" src="payment-return.js"></script>
+</body>
+</html>

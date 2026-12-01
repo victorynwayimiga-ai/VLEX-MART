@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="82" y1="49" x2="718" y2="750" gradientUnits="userSpaceOnUse"><stop stop-color="#E4EDF0"/><stop offset="1" stop-color="#C8D7D9"/></linearGradient>
+    <linearGradient id="door" x1="178" y1="179" x2="443" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#8E6849"/><stop offset="1" stop-color="#533E32"/></linearGradient>
+    <linearGradient id="glass" x1="473" y1="229" x2="653" y2="476" gradientUnits="userSpaceOnUse"><stop stop-color="#D7F0F0"/><stop offset="1" stop-color="#8EB5B7"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="40" fill="url(#bg)"/>
+  <path d="M0 617h800v183H0z" fill="#D1C8BB"/><path d="M0 617h800" stroke="#B7AC9E" stroke-width="4"/>
+  <circle cx="637" cy="153" r="90" fill="#FFF9E9" fill-opacity=".66"/>
+  <ellipse cx="403" cy="677" rx="239" ry="25" fill="#344044" fill-opacity=".16"/>
+  <rect x="121" y="126" width="334" height="518" rx="8" fill="#E8E2D6" stroke="#9D927F" stroke-width="8"/>
+  <rect x="145" y="151" width="283" height="469" rx="5" fill="url(#door)"/>
+  <rect x="164" y="171" width="245" height="429" rx="3" stroke="#C9A882" stroke-width="8"/>
+  <rect x="187" y="195" width="198" height="205" rx="2" fill="#9A7657" fill-opacity=".55"/>
+  <path d="M187 419h198v156H187z" fill="#7D5B42" fill-opacity=".65"/>
+  <circle cx="383" cy="418" r="10" fill="#E8D3A8"/>
+  <rect x="480" y="188" width="213" height="323" rx="7" fill="#F5F0E6" stroke="#8E9A92" stroke-width="8"/>
+  <rect x="501" y="210" width="171" height="280" fill="url(#glass)"/>
+  <path d="M586 210v280m-85-140h171" stroke="#F8F7F1" stroke-width="12"/>
+  <path d="M501 390c35-43 61-52 90-29 31-37 57-43 81-17v146H501V390Z" fill="#E7F2DF" fill-opacity=".75"/>
+  <path d="M456 642h253" stroke="#978C7D" stroke-width="9" stroke-linecap="round"/>
+</svg>

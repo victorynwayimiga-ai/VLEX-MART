@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review your VlexMart order and provide delivery details.">
+    <title>Checkout | VlexMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body class="checkout-page">
+    <header class="site-header checkout-header">
+        <a class="brand" href="index.html" aria-label="VlexMart home">
+            <img src="img/Logo.jpg" alt="VlexMart">
+        </a>
+        <a class="checkout-back" href="index.html">← Continue shopping</a>
+        <span class="secure-label">Checkout</span>
+    </header>
+
+    <main class="checkout-main">
+        <div class="checkout-intro">
+            <p class="eyebrow">Almost yours</p>
+            <h1>Checkout</h1>
+            <p>Review your NGN total and tell us where to deliver your order.</p>
+        </div>
+
+        <div class="checkout-layout">
+            <form class="delivery-form" id="delivery-form">
+                <section class="checkout-section">
+                    <div class="checkout-section-title">
+                        <span>01</span>
+                        <div>
+                            <h2>Contact details</h2>
+                            <p>For order and delivery updates</p>
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <label class="field field-full">
+                            Email address
+                            <input name="email" type="email" autocomplete="email" required>
+                        </label>
+                        <label class="field field-full">
+                            Phone number
+                            <input name="phone" type="tel" autocomplete="tel" required>
+                        </label>
+                    </div>
+                </section>
+
+                <section class="checkout-section">
+                    <div class="checkout-section-title">
+                        <span>02</span>
+                        <div>
+                            <h2>Delivery address</h2>
+                            <p>Where should we bring your order?</p>
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <label class="field">
+                            First name
+                            <input name="firstName" autocomplete="given-name" required>
+                        </label>
+                        <label class="field">
+                            Last name
+                            <input name="lastName" autocomplete="family-name" required>
+                        </label>
+                        <label class="field field-full">
+                            Street address
+                            <input name="address" autocomplete="street-address" required>
+                        </label>
+                        <label class="field">
+                            City
+                            <input name="city" autocomplete="address-level2" required>
+                        </label>
+                        <label class="field">
+                            State / region
+                            <input name="region" autocomplete="address-level1" required>
+                        </label>
+                        <label class="field">
+                            Postal code
+                            <input name="postalCode" autocomplete="postal-code" required>
+                        </label>
+                        <label class="field">
+                            Country
+                            <input name="country" autocomplete="country-name" required>
+                        </label>
+                    </div>
+                </section>
+
+                <section class="checkout-section">
+                    <div class="checkout-section-title">
+                        <span>03</span>
+                        <div>
+                            <h2>Payment method</h2>
+                            <p>Choose online checkout, cash on delivery, or manual bank transfer.</p>
+                        </div>
+                    </div>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="paystack" checked>
+                        <span class="payment-radio"></span>
+                        <span class="payment-copy">
+                            <strong>Pay by card, bank, or another available method</strong>
+                            <small>Paystack displays payment methods supported for your account and location. Availability varies.</small>
+                        </span>
+                        <span class="payment-tag">NGN</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="cash-on-delivery">
+                        <span class="payment-radio"></span>
+                        <span class="payment-copy">
+                            <strong>Cash on delivery</strong>
+                            <small>Pay in cash when the order arrives. Delivery coverage must be confirmed by the store.</small>
+                        </span>
+                        <span class="payment-tag">No upfront charge</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="bank-transfer">
+                        <span class="payment-radio"></span>
+                        <span class="payment-copy">
+                            <strong>Manual bank transfer</strong>
+                            <small>Transfer the exact order total from your banking app. The store confirms receipt manually.</small>
+                        </span>
+                        <span class="payment-tag">Manual</span>
+                    </label>
+                    <p class="payment-info-note" aria-live="polite">Your card details are entered on Paystack, not on VlexMart. Your order is confirmed only after the server verifies payment.</p>
+                    <div class="bank-transfer-preview" hidden>
+                        <p>Current cart total: <strong data-preview-total></strong>. The server confirms the final amount when you submit your order request.</p>
+                        <dl>
+                            <div><dt>Bank</dt><dd data-preview-bank-name></dd></div>
+                            <div><dt>Account name</dt><dd data-preview-account-name></dd></div>
+                            <div><dt>Account number</dt><dd data-preview-account-number></dd></div>
+                        </dl>
+                        <small>Use the order reference shown after submitting as the transfer narration. Do not transfer before receiving that reference; payment remains pending until the store verifies the deposit.</small>
+                    </div>
+                </section>
+
+                <p class="checkout-note">Your contact and delivery details are sent to VlexMart’s payment server to create the order. The demo sign-in is still browser-only and is not a real customer account.</p>
+                <button class="place-order-button" type="submit">Continue to payment <span aria-hidden="true">→</span></button>
+                <p class="checkout-error" role="alert"></p>
+            </form>
+
+            <aside class="order-summary">
+                <div class="summary-heading">
+                    <div>
+                        <p class="eyebrow">Your selection</p>
+                        <h2>Order summary</h2>
+                    </div>
+                    <a href="index.html#products">Edit</a>
+                </div>
+                <div class="summary-items"></div>
+                <div class="summary-totals">
+                    <div><span>Subtotal</span><strong class="summary-subtotal">₦0</strong></div>
+                    <div><span>Delivery</span><strong>Free</strong></div>
+                    <div class="summary-grand-total"><span>Total</span><strong class="summary-total">₦0</strong></div>
+                </div>
+                <p class="summary-footnote">Cash-on-delivery and bank-transfer orders stay pending until the store confirms delivery or verifies the payment.</p>
+            </aside>
+        </div>
+
+        <section class="order-confirmation" hidden aria-live="polite">
+            <div class="confirmation-mark" aria-hidden="true">✓</div>
+            <p class="eyebrow">Order request received</p>
+            <h2>Thanks for your order.</h2>
+            <p class="confirmation-copy"></p>
+            <p class="confirmation-number"></p>
+            <dl class="bank-transfer-details" hidden>
+                <div><dt>Bank</dt><dd data-bank-name></dd></div>
+                <div><dt>Account name</dt><dd data-account-name></dd></div>
+                <div><dt>Account number</dt><dd data-account-number></dd></div>
+                <div><dt>Exact amount</dt><dd data-transfer-amount></dd></div>
+                <div><dt>Payment reference</dt><dd data-transfer-reference></dd></div>
+            </dl>
+            <a class="header-cta" href="profile.html">View order in profile</a>
+            <a class="checkout-back confirmation-track-link" href="track-order.html">Track this order</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <img src="img/Logo.jpg" alt="VlexMart">
+        <p>Shop more. Spend less.</p>
+    </footer>
+    <script type="module" src="checkout.js"></script>
+    <script src="page-transition.js"></script>
+</body>
+</html>

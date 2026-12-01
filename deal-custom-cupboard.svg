@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="86" y1="51" x2="716" y2="748" gradientUnits="userSpaceOnUse"><stop stop-color="#E9F0E8"/><stop offset="1" stop-color="#CEDCCF"/></linearGradient>
+    <linearGradient id="cabinet" x1="218" y1="168" x2="584" y2="637" gradientUnits="userSpaceOnUse"><stop stop-color="#B8865E"/><stop offset="1" stop-color="#765139"/></linearGradient>
+    <linearGradient id="door" x1="250" y1="223" x2="397" y2="595" gradientUnits="userSpaceOnUse"><stop stop-color="#D3A77B"/><stop offset="1" stop-color="#A5744F"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="40" fill="url(#bg)"/>
+  <path d="M0 616h800v184H0z" fill="#D1C9B9"/><path d="M0 616h800" stroke="#B7AE9D" stroke-width="4"/>
+  <circle cx="621" cy="166" r="99" fill="#FAFCF4" fill-opacity=".62"/>
+  <ellipse cx="401" cy="671" rx="203" ry="27" fill="#41372D" fill-opacity=".18"/>
+  <rect x="207" y="143" width="386" height="487" rx="16" fill="url(#cabinet)" stroke="#694832" stroke-width="7"/>
+  <rect x="225" y="161" width="350" height="98" rx="8" fill="#D2AB81"/>
+  <path d="M230 256h340" stroke="#855D41" stroke-width="7"/>
+  <rect x="236" y="276" width="153" height="314" rx="7" fill="url(#door)" stroke="#845D41" stroke-width="5"/>
+  <rect x="410" y="276" width="153" height="314" rx="7" fill="url(#door)" stroke="#845D41" stroke-width="5"/>
+  <rect x="250" y="290" width="125" height="286" rx="5" stroke="#E0B990" stroke-width="5"/>
+  <rect x="424" y="290" width="125" height="286" rx="5" stroke="#E0B990" stroke-width="5"/>
+  <path d="M362 422v42m76-42v42" stroke="#E8D2AF" stroke-width="9" stroke-linecap="round"/>
+  <path d="M225 191h350m-350 27h350" stroke="#BC916C" stroke-width="4" stroke-opacity=".7"/>
+  <path d="M237 630v22m325-22v22" stroke="#574332" stroke-width="14" stroke-linecap="round"/>
+</svg>

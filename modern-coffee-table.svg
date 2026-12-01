@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="91" y1="46" x2="711" y2="749" gradientUnits="userSpaceOnUse"><stop stop-color="#F3EEE6"/><stop offset="1" stop-color="#DDD5CB"/></linearGradient>
+    <linearGradient id="top" x1="165" y1="400" x2="650" y2="542" gradientUnits="userSpaceOnUse"><stop stop-color="#9C684C"/><stop offset=".5" stop-color="#C18D67"/><stop offset="1" stop-color="#80553F"/></linearGradient>
+    <filter id="shadow" x="99" y="477" width="615" height="177" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="19"/></filter>
+  </defs>
+  <rect width="800" height="800" rx="38" fill="url(#bg)"/>
+  <path d="M0 595h800v205H0z" fill="#D8CDC1"/>
+  <path d="M0 595h800" stroke="#BFB1A3" stroke-width="4"/>
+  <ellipse cx="406" cy="573" rx="263" ry="48" fill="#30261F" fill-opacity=".17" filter="url(#shadow)"/>
+  <path d="m148 409 242-90 271 76-245 99-268-85Z" fill="url(#top)"/>
+  <path d="m148 409 268 85v40l-268-87v-38Z" fill="#724B38"/>
+  <path d="m416 494 245-99v39l-245 100v-40Z" fill="#634331"/>
+  <path d="m207 432 185-68m-126 93 183-70m-106 96 186-72" stroke="#DDB48F" stroke-opacity=".45" stroke-width="4"/>
+  <path d="m204 466 24 171h29l-9-162m352-7-25 168h-28l9-157" fill="#46332A"/>
+  <path d="m374 510-10 128h28l23-120m-77-17 13 137h27" fill="#624532"/>
+  <rect x="300" y="373" width="52" height="11" rx="5" transform="rotate(-20 300 373)" fill="#F3E9DB"/>
+  <path d="M324 350h4v28h-4z" transform="rotate(-20 324 350)" fill="#F3E9DB"/>
+  <rect x="318" y="344" width="28" height="33" rx="4" transform="rotate(-20 318 344)" fill="#B5162B"/>
+  <path d="M524 349c0-22 15-37 33-37s33 15 33 37l-7 35h-52l-7-35Z" fill="#F0D8B9"/>
+  <path d="M516 385h83l-7 13h-69l-7-13Z" fill="#A27353"/>
+  <path d="M557 312c-2-26 8-44 24-57m-25 57c-21-11-29-26-26-46" stroke="#718A69" stroke-width="7" stroke-linecap="round"/>
+  <path d="M581 261c16-12 32-10 44 2-12 16-29 18-44-2Zm-51 8c-15-13-17-29-7-43 18 9 23 25 7 43Z" fill="#819777"/>
+</svg>

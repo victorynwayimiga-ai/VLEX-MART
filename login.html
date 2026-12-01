@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign in or create a VlexMart demo account.">
+    <script>
+        if (new URLSearchParams(window.location.search).has("logout")) {
+            sessionStorage.removeItem("vlexmart-demo-access");
+            sessionStorage.removeItem("vlexmart-demo-name");
+            sessionStorage.removeItem("vlexmart-demo-email");
+            sessionStorage.removeItem("vlexmart-demo-orders");
+            sessionStorage.removeItem("vlexmart-paid-orders");
+            sessionStorage.removeItem("vlexmart-orders");
+            sessionStorage.removeItem("vlexmart-demo-wishlist");
+            window.history.replaceState(null, "", window.location.pathname);
+        } else if (sessionStorage.getItem("vlexmart-demo-access") === "true") {
+            window.location.replace("index.html");
+        }
+    </script>
+    <title>Welcome to VlexMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body class="login-page">
+    <header class="site-header login-header">
+        <a class="brand" href="index.html" aria-label="VlexMart home">
+            <img src="img/Logo.jpg" alt="VlexMart">
+        </a>
+        <span class="login-header-note">SHOP MORE. SPEND LESS.</span>
+    </header>
+
+    <main class="login-main">
+        <section class="login-story" aria-labelledby="login-story-title">
+            <p class="eyebrow">Your next chapter starts here</p>
+            <h1 id="login-story-title">Good finds.<br><span>Fresh starts.</span></h1>
+            <p>Sign in or create a demo account to explore the VlexMart storefront.</p>
+            <div class="login-story-note">
+                <span aria-hidden="true">✦</span>
+                <div><strong>One place to explore</strong><small>Discover home, tech, and everyday favorites.</small></div>
+            </div>
+        </section>
+
+        <section class="login-card" aria-labelledby="login-title">
+            <div class="login-card-heading">
+                <span class="login-mark" aria-hidden="true">V</span>
+                <p class="eyebrow">Welcome to VlexMart</p>
+                <h2 id="login-title">Your store, your way.</h2>
+                <p>Choose how you’d like to continue.</p>
+            </div>
+
+            <div class="login-tabs" role="tablist" aria-label="Account options">
+                <button class="login-tab is-active" id="login-tab" type="button" role="tab" aria-selected="true" aria-controls="account-form-panel" data-mode="login">Log in</button>
+                <button class="login-tab" id="create-tab" type="button" role="tab" aria-selected="false" aria-controls="account-form-panel" data-mode="create">Create account</button>
+            </div>
+
+            <form class="account-form" id="account-form" novalidate>
+                <div class="account-name-field" hidden>
+                    <label for="account-name">Your name</label>
+                    <input id="account-name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan">
+                </div>
+
+                <label for="account-email">Email address</label>
+                <input id="account-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+
+                <label for="account-password">Password</label>
+                <div class="password-field">
+                    <input id="account-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+                    <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">Show</button>
+                </div>
+                <p class="account-password-hint" hidden>Use at least 8 characters for this demo.</p>
+
+                <button class="account-submit" type="submit">Continue to VlexMart <span aria-hidden="true">→</span></button>
+                <p class="account-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <p class="demo-notice"><strong>Demo account only.</strong> This page doesn’t verify real accounts or send details to a server. Passwords are not stored. For real sign-in, the app needs a secure authentication service.</p>
+        </section>
+    </main>
+
+    <footer class="login-footer">
+        <img src="img/Logo.jpg" alt="VlexMart">
+        <p>Shop more. Spend less.</p>
+    </footer>
+
+    <script src="login.js"></script>
+    <script src="page-transition.js"></script>
+</body>
+</html>

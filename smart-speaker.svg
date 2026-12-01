@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="60" x2="720" y2="745" gradientUnits="userSpaceOnUse"><stop stop-color="#E8EFF0"/><stop offset="1" stop-color="#D4D9DD"/></linearGradient>
+    <linearGradient id="speaker" x1="277" y1="248" x2="527" y2="601" gradientUnits="userSpaceOnUse"><stop stop-color="#576166"/><stop offset="1" stop-color="#22292E"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="38" fill="url(#bg)"/>
+  <circle cx="602" cy="167" r="110" fill="#fff" fill-opacity=".52"/>
+  <path d="M0 612h800v188H0z" fill="#D5CEC5"/>
+  <path d="M0 612h800" stroke="#BEB6AC" stroke-width="4"/>
+  <ellipse cx="402" cy="662" rx="152" ry="24" fill="#263034" fill-opacity=".2"/>
+  <rect x="281" y="246" width="238" height="369" rx="112" fill="url(#speaker)"/>
+  <path d="M303 383h194v154c0 49-40 89-89 89h-16c-49 0-89-40-89-89V383Z" fill="#313A3F"/>
+  <path d="M319 410h162m-162 22h162m-162 22h162m-162 22h162m-162 22h162m-162 22h162m-162 22h162m-162 22h162" stroke="#899194" stroke-opacity=".48" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="400" cy="300" rx="100" ry="43" fill="#68747A"/>
+  <ellipse cx="400" cy="300" rx="77" ry="28" fill="#283136"/>
+  <circle cx="350" cy="299" r="7" fill="#D7E3DF"/>
+  <circle cx="400" cy="299" r="7" fill="#D7E3DF"/>
+  <circle cx="450" cy="299" r="7" fill="#D7E3DF"/>
+  <path d="M328 349c19-20 43-30 72-30m-57 52c15-14 33-21 56-21m72-1c-19-20-43-30-72-30m57 52c-15-14-33-21-56-21" stroke="#B5162B" stroke-opacity=".75" stroke-width="6" stroke-linecap="round"/>
+</svg>

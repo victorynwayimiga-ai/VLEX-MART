@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Private VlexMart order and shipment update dashboard.">
+    <title>Store Tracking | VlexMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="store-tracking.css">
+</head>
+<body class="store-tracking-page">
+    <header class="site-header store-tracking-header">
+        <a class="brand" href="index.html" aria-label="VlexMart home">
+            <img src="img/Logo.jpg" alt="VlexMart">
+        </a>
+        <a class="tracking-back" href="track-order.html">Customer tracking page</a>
+        <span class="store-only-label">Store tools</span>
+    </header>
+
+    <main class="store-tracking-main">
+        <section class="store-tracking-intro">
+            <p class="eyebrow">Store operations</p>
+            <h1>Shipment<br><span>updates.</span></h1>
+            <p>Confirm manual transfers and record verified dispatch updates for customers.</p>
+        </section>
+
+        <section class="store-access-card" aria-labelledby="store-access-title">
+            <div>
+                <h2 id="store-access-title">Store access</h2>
+                <p>Enter the private <code>TRACKING_ADMIN_TOKEN</code> configured on the server. It is held in this page’s memory only and cleared when you leave or reload.</p>
+            </div>
+            <form id="store-access-form">
+                <label for="store-token">Store token</label>
+                <div class="store-access-controls">
+                    <input id="store-token" name="token" type="password" autocomplete="current-password" required>
+                    <button type="submit">Open dashboard</button>
+                </div>
+            </form>
+        </section>
+        <p class="store-tracking-message" role="status" aria-live="polite"></p>
+        <p class="store-tracking-error" role="alert" hidden></p>
+
+        <section class="store-orders" aria-labelledby="store-orders-title" hidden>
+            <div class="store-orders-heading">
+                <div>
+                    <p class="eyebrow">Latest orders</p>
+                    <h2 id="store-orders-title">Manage fulfillment</h2>
+                </div>
+                <div class="store-orders-actions">
+                    <button class="store-refresh-button" type="button">Refresh</button>
+                    <button class="store-lock-button" type="button">Lock dashboard</button>
+                </div>
+            </div>
+            <p class="store-orders-empty" hidden>No orders have been placed yet.</p>
+            <div class="store-order-list"></div>
+        </section>
+    </main>
+
+    <footer class="store-tracking-footer">
+        <img src="img/Logo.jpg" alt="VlexMart">
+        <p>Store tracking tools</p>
+    </footer>
+
+    <script src="store-tracking.js"></script>
+</body>
+</html>

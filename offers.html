@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop VlexMart featured deals with special prices and free delivery.">
+    <title>Featured Deals | VlexMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="offers.css">
+</head>
+<body>
+    <header class="site-header offers-header">
+        <a class="brand" href="index.html" aria-label="VlexMart home">
+            <img src="img/Logo.jpg" alt="VlexMart">
+        </a>
+        <a class="offers-home" href="index.html">Back to store</a>
+        <div class="header-actions">
+            <button class="search-toggle" type="button" aria-haspopup="dialog" aria-controls="product-search-dialog" aria-label="Search products">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+                <span>Search</span>
+            </button>
+            <button class="cart-toggle" type="button" aria-controls="cart-drawer" aria-expanded="false" aria-label="Open cart">
+                <span class="cart-label">Cart</span> <span class="cart-count" aria-live="polite">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="offers-hero">
+            <p class="eyebrow">Limited-time home offers</p>
+            <h1>Refresh your home.<br><span>Spend less.</span></h1>
+            <p>Discover useful home upgrades at special prices, with free delivery on every featured deal.</p>
+            <div class="offers-promise">
+                <span aria-hidden="true">✓</span>
+                <strong>Free delivery on all deals</strong>
+                <span>Discounted prices shown below</span>
+            </div>
+        </section>
+
+        <section class="offers-catalog" aria-labelledby="deals-title">
+            <div class="offers-section-heading">
+                <div>
+                    <p class="eyebrow">Shop the edit</p>
+                    <h2 id="deals-title">Household deals</h2>
+                </div>
+                <p>Small comforts and room-changing updates.</p>
+            </div>
+            <div class="catalog-search-status" role="status" aria-live="polite" hidden>
+                <span class="catalog-search-message"></span>
+                <button class="catalog-search-clear" type="button">Show all deals</button>
+            </div>
+
+            <div class="product-grid deal-grid">
+                <article class="product-card deal-card">
+                    <div class="product-image">
+                        <img src="img/2slice toaster.webp" alt="Illustration of a modern two-slice toaster">
+                        <span class="deal-badge">Save 25%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="deal-copy"><h3>Modern 2-Slice Toaster</h3><p>Quick, even breakfast toast</p></div>
+                        <div class="deal-pricing"><del>$80</del><strong>$60</strong></div>
+                    </div>
+                    <p class="deal-delivery"><span aria-hidden="true">✓</span> Free delivery</p>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Modern 2-Slice Toaster">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Modern 2-Slice Toaster">Chat now</button>
+                    </div>
+                </article>
+
+                <article class="product-card deal-card">
+                    <div class="product-image">
+                        <img src="img/cotten blind.avif" alt="Illustration of cotton roller blinds covering a window">
+                        <span class="deal-badge">Save 30%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="deal-copy"><h3>Cotton Roller Blinds</h3><p>Soft light-filtering window cover</p></div>
+                        <div class="deal-pricing"><del>$120</del><strong>$84</strong></div>
+                    </div>
+                    <p class="deal-delivery"><span aria-hidden="true">✓</span> Free delivery</p>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Cotton Roller Blinds">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Cotton Roller Blinds">Chat now</button>
+                    </div>
+                </article>
+
+                <article class="product-card deal-card">
+                    <div class="product-image">
+                        <img src="img/rechargeable bulb.jpg" alt="Illustration of rechargeable LED light bulbs">
+                        <span class="deal-badge">Save 25%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="deal-copy"><h3>Rechargeable LED Bulbs</h3><p>Handy backup light, 2-pack</p></div>
+                        <div class="deal-pricing"><del>$48</del><strong>$36</strong></div>
+                    </div>
+                    <p class="deal-delivery"><span aria-hidden="true">✓</span> Free delivery</p>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Rechargeable LED Bulbs">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Rechargeable LED Bulbs">Chat now</button>
+                    </div>
+                </article>
+
+                <article class="product-card deal-card">
+                    <div class="product-image">
+                        <img src="img/modern chair.webp" alt="Illustration of a modern upholstered accent chair">
+                        <span class="deal-badge">Save 25%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="deal-copy"><h3>Modern Accent Chair</h3><p>Comfort with a clean silhouette</p></div>
+                        <div class="deal-pricing"><del>$420</del><strong>$315</strong></div>
+                    </div>
+                    <p class="deal-delivery"><span aria-hidden="true">✓</span> Free delivery</p>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Modern Accent Chair">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Modern Accent Chair">Chat now</button>
+                    </div>
+                </article>
+
+                <article class="product-card deal-card">
+                    <div class="product-image">
+                        <img src="img/customized cupboard.jfif" alt="Illustration of a custom wooden cupboard">
+                        <span class="deal-badge">Save 25%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="deal-copy"><h3>Custom-Finish Cupboard</h3><p>Made-to-order storage style</p></div>
+                        <div class="deal-pricing"><del>$980</del><strong>$735</strong></div>
+                    </div>
+                    <p class="deal-delivery"><span aria-hidden="true">✓</span> Free delivery</p>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Custom-Finish Cupboard">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Custom-Finish Cupboard">Chat now</button>
+                    </div>
+                </article>
+
+                <article class="product-card deal-card">
+                    <div class="product-image">
+                        <img src="img/modern doors.jfif" alt="Illustration of a modern front door and window set">
+                        <span class="deal-badge">Save 25%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="deal-copy"><h3>Modern Door &amp; Window Set</h3><p>Contemporary home entry upgrade</p></div>
+                        <div class="deal-pricing"><del>$1,200</del><strong>$900</strong></div>
+                    </div>
+                    <p class="deal-delivery"><span aria-hidden="true">✓</span> Free delivery</p>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Modern Door &amp; Window Set">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Modern Door &amp; Window Set">Chat now</button>
+                    </div>
+                </article>
+
+                <article class="product-card deal-card">
+                    <div class="product-image">
+                        <img src="img/ceramic set.webp" alt="Illustration of a ceramic dinnerware set">
+                        <span class="deal-badge">Save 25%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="deal-copy"><h3>Ceramic Dinnerware Set</h3><p>Everyday plates and serving pieces</p></div>
+                        <div class="deal-pricing"><del>$96</del><strong>$72</strong></div>
+                    </div>
+                    <p class="deal-delivery"><span aria-hidden="true">✓</span> Free delivery</p>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Ceramic Dinnerware Set">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Ceramic Dinnerware Set">Chat now</button>
+                    </div>
+                </article>
+
+                <article class="product-card deal-card">
+                    <div class="product-image">
+                        <img src="img/modern celing fan.webp" alt="Illustration of a modern ceiling fan with light">
+                        <span class="deal-badge">Save 25%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="deal-copy"><h3>Modern Ceiling Fan</h3><p>Quiet airflow with built-in light</p></div>
+                        <div class="deal-pricing"><del>$240</del><strong>$180</strong></div>
+                    </div>
+                    <p class="deal-delivery"><span aria-hidden="true">✓</span> Free delivery</p>
+                    <div class="product-actions">
+                        <button class="add-to-cart" type="button" data-product="Modern Ceiling Fan">Add to cart</button>
+                        <button class="chat-now" type="button" data-product="Modern Ceiling Fan">Chat now</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="img/Logo.jpg" alt="VlexMart">
+        <p>Shop more. Spend less.</p>
+    </footer>
+
+    <dialog class="product-search-dialog" id="product-search-dialog" aria-labelledby="product-search-title">
+        <div class="product-search-panel">
+            <div class="product-search-topline">
+                <span><i aria-hidden="true">✦</i> VLEXMART / FIND</span>
+                <button class="product-search-close" type="button" aria-label="Close product search">×</button>
+            </div>
+            <p class="eyebrow">The good-find desk</p>
+            <h2 id="product-search-title">What are you <span>looking for?</span></h2>
+            <p class="product-search-intro">Search the collection by product name or a detail that matters to you.</p>
+            <form class="product-search-form">
+                <label for="product-search-input">Product or keyword</label>
+                <div class="product-search-field">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+                    <input id="product-search-input" type="search" name="query" placeholder="Try “toaster” or “blinds”" autocomplete="off" required>
+                    <button type="submit">Find it <span aria-hidden="true">→</span></button>
+                </div>
+            </form>
+            <div class="product-search-suggestions" aria-label="Popular searches">
+                <span>Quick finds</span>
+                <button type="button" data-search-term="toaster">Toaster</button>
+                <button type="button" data-search-term="blinds">Blinds</button>
+                <button type="button" data-search-term="chair">Chair</button>
+            </div>
+            <p class="product-search-footnote">Search across product names, descriptions, and image details.</p>
+        </div>
+    </dialog>
+
+    <div class="cart-overlay" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping cart">
+        <div class="cart-header">
+            <div>
+                <p class="eyebrow">Your selection</p>
+                <h2>Shopping cart</h2>
+            </div>
+            <button class="cart-close" type="button" aria-label="Close cart">×</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong>₦0</strong>
+            </div>
+            <button class="checkout-button" type="button" disabled>Continue to checkout</button>
+        </div>
+    </aside>
+
+    <script type="module" src="script.js"></script>
+    <script src="product-gallery.js"></script>
+    <script src="wishlist.js"></script>
+    <script src="page-transition.js"></script>
+</body>
+</html>
